@@ -1,5 +1,11 @@
 # Netflix Clone — Full-Stack Streaming Prototype
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://netflix-clone-streaming-platform-pr.vercel.app)
+![Next.js 16](https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-Postgres_%2B_RLS-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
+> **Live App:** [netflix-clone-streaming-platform-pr.vercel.app](https://netflix-clone-streaming-platform-pr.vercel.app) · **Health Check:** [`/api/health`](https://netflix-clone-streaming-platform-pr.vercel.app/api/health)
 A non-commercial, learning-focused full-stack Netflix clone built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS v4**, **Supabase (PostgreSQL, Auth, Row Level Security)**, and the **TMDB API**.
 
 ---
